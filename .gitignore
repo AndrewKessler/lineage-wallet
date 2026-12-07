@@ -1,0 +1,11 @@
+﻿/target/
+/wallet.json
+/address.txt
+*.seed
+*.mnemonic
+*.key
+*.pem
+*.p12
+*.backup
+.env
+.env.*
